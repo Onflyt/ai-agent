@@ -1,0 +1,14 @@
+{
+  "$schema": "https://onflyt.com/schema.json",
+  "name": "my-agent",
+  "framework": "python",
+  "runtime": "agentic",
+  "startCommand": "uvicorn src.main:app --host 0.0.0.0 --port 8080",
+  "agent": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "type": "single",
+    "tools": ["web_search"]
+  },
+  "envVars": ["OPENAI_API_KEY", "USE_OLLAMA", "MODEL", "AGENT_NAME"]
+}
